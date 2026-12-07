@@ -1,0 +1,16 @@
+# Original team slide decks, reports, project archives and identity-bearing documents
+*.pptx
+*.pdf
+*.docx
+*.zip
+*.blend
+*.blend1
+original_materials/
+private/
+raw_data/
+# Local build and temporary files
+.DS_Store
+Thumbs.db
+__pycache__/
+.env
+.env.*
